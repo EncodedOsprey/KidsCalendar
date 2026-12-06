@@ -1,0 +1,260 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Family//Kids Bedtime Routine//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kids' Bedtime Routine
+X-WR-CALDESC:Weeknight routine for ages 2 and 5: 4:30-8:00 PM\, Monday-Frid
+ ay. Lights out 7:00 PM (age 2) and 8:00 PM (age 5).
+BEGIN:VEVENT
+UID:both-1630-mo@kids-bedtime-routine
+DTSTAMP:20261206T215757Z
+DTSTART:20261207T163000
+DTEND:20261207T171500
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:🤸 Active play – Freeze dance party
+DESCRIPTION:Both kids · 4:30–5:15 PM\nToday's idea: Freeze dance party\n
+ \nBurn off energy together: outside while it's light\, inside once it's da
+ rk. Lots of movement now makes for an easier bedtime later.
+CATEGORIES:Bedtime routine,Both kids
+END:VEVENT
+BEGIN:VEVENT
+UID:both-1630-tu@kids-bedtime-routine
+DTSTAMP:20261206T215757Z
+DTSTART:20261208T163000
+DTEND:20261208T171500
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:🤸 Active play – Pillow obstacle course
+DESCRIPTION:Both kids · 4:30–5:15 PM\nToday's idea: Pillow obstacle cour
+ se\n\nBurn off energy together: outside while it's light\, inside once it'
+ s dark. Lots of movement now makes for an easier bedtime later.
+CATEGORIES:Bedtime routine,Both kids
+END:VEVENT
+BEGIN:VEVENT
+UID:both-1630-we@kids-bedtime-routine
+DTSTAMP:20261206T215757Z
+DTSTART:20261209T163000
+DTEND:20261209T171500
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:🤸 Active play – Scavenger hunt
+DESCRIPTION:Both kids · 4:30–5:15 PM\nToday's idea: Scavenger hunt\n\nBu
+ rn off energy together: outside while it's light\, inside once it's dark. 
+ Lots of movement now makes for an easier bedtime later.
+CATEGORIES:Bedtime routine,Both kids
+END:VEVENT
+BEGIN:VEVENT
+UID:both-1630-th@kids-bedtime-routine
+DTSTAMP:20261206T215757Z
+DTSTART:20261210T163000
+DTEND:20261210T171500
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:🤸 Active play – Animal moves & Simon Says
+DESCRIPTION:Both kids · 4:30–5:15 PM\nToday's idea: Animal moves & Simon
+  Says\n\nBurn off energy together: outside while it's light\, inside once 
+ it's dark. Lots of movement now makes for an easier bedtime later.
+CATEGORIES:Bedtime routine,Both kids
+END:VEVENT
+BEGIN:VEVENT
+UID:both-1630-fr@kids-bedtime-routine
+DTSTAMP:20261206T215757Z
+DTSTART:20261211T163000
+DTEND:20261211T171500
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:🤸 Active play – Balloon keep-up
+DESCRIPTION:Both kids · 4:30–5:15 PM\nToday's idea: Balloon keep-up\n\nB
+ urn off energy together: outside while it's light\, inside once it's dark.
+  Lots of movement now makes for an easier bedtime later.
+CATEGORIES:Bedtime routine,Both kids
+END:VEVENT
+BEGIN:VEVENT
+UID:both-1715-mo-tu-we-th-fr@kids-bedtime-routine
+DTSTAMP:20261206T215757Z
+DTSTART:20261207T171500
+DTEND:20261207T173000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR
+SUMMARY:🧼 Wash hands & set the table
+DESCRIPTION:Both kids · 5:15–5:30 PM\n\nLittle helpers: the 5-year-old s
+ ets out napkins\, cups and spoons\; the 2-year-old puts toys in the bin. E
+ veryone washes hands.
+CATEGORIES:Bedtime routine,Both kids
+END:VEVENT
+BEGIN:VEVENT
+UID:both-1730-mo-tu-we-th-fr@kids-bedtime-routine
+DTSTAMP:20261206T215757Z
+DTSTART:20261207T173000
+DTEND:20261207T180000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR
+SUMMARY:🍽️ Family dinner
+DESCRIPTION:Both kids · 5:30–6:00 PM\n\nEat together with screens away. 
+ Conversation starter: "What made you laugh today?"
+CATEGORIES:Bedtime routine,Both kids
+END:VEVENT
+BEGIN:VEVENT
+UID:both-1800-mo-tu-we-th-fr@kids-bedtime-routine
+DTSTAMP:20261206T215757Z
+DTSTART:20261207T180000
+DTEND:20261207T181500
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR
+SUMMARY:🧸 Tidy up + screens off
+DESCRIPTION:Both kids · 6:00–6:15 PM\n\nClean-up song and toys away. TVs
+  and tablets off for the rest of the night (no screens in the last hour be
+ fore bed). Dim the lights to signal wind-down.
+CATEGORIES:Bedtime routine,Both kids
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧸 Tidy up + screens off
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:both-1815-mo-tu-we-th-fr@kids-bedtime-routine
+DTSTAMP:20261206T215757Z
+DTSTART:20261207T181500
+DTEND:20261207T183500
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR
+SUMMARY:🛁 Bath time
+DESCRIPTION:Both kids · 6:15–6:35 PM\n\nA warm\, calm bath together. On 
+ non-bath nights\, do a quick wash-up (face\, hands\, feet) instead.
+CATEGORIES:Bedtime routine,Both kids
+END:VEVENT
+BEGIN:VEVENT
+UID:2yo-1835-mo-tu-we-th-fr@kids-bedtime-routine
+DTSTAMP:20261206T215757Z
+DTSTART:20261207T183500
+DTEND:20261207T184500
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR
+SUMMARY:🪥 2yo: PJs\, diaper & teeth
+DESCRIPTION:2-year-old · 6:35–6:45 PM\n\nFresh diaper (or a potty try)\,
+  pajamas\, then brush teeth with a rice-grain-size smear of fluoride tooth
+ paste.
+CATEGORIES:Bedtime routine,2-year-old
+END:VEVENT
+BEGIN:VEVENT
+UID:2yo-1845-mo-tu-we-th-fr@kids-bedtime-routine
+DTSTAMP:20261206T215757Z
+DTSTART:20261207T184500
+DTEND:20261207T190000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR
+SUMMARY:📚 2yo: Books\, lullaby & lights out
+DESCRIPTION:2-year-old · 6:45–7:00 PM\n\nDim room\, 2 short books\, the 
+ same lullaby every night\, lovey and white noise. Lights out by 7:00 PM.
+CATEGORIES:Bedtime routine,2-year-old
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 2yo: Books\, lullaby & lights out
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5yo-1835-mo-tu-we-th-fr@kids-bedtime-routine
+DTSTAMP:20261206T215757Z
+DTSTART:20261207T183500
+DTEND:20261207T184500
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR
+SUMMARY:👕 5yo: PJs & lay out tomorrow's clothes
+DESCRIPTION:5-year-old · 6:35–6:45 PM\n\nBig-kid job: PJs on by yourself
+ \, dirty clothes in the hamper\, and lay out tomorrow's outfit.
+CATEGORIES:Bedtime routine,5-year-old
+END:VEVENT
+BEGIN:VEVENT
+UID:5yo-1845-mo-tu-we-th-fr@kids-bedtime-routine
+DTSTAMP:20261206T215757Z
+DTSTART:20261207T184500
+DTEND:20261207T190000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR
+SUMMARY:🧩 5yo: Quiet play
+DESCRIPTION:5-year-old · 6:45–7:00 PM\n\nGoodnight hug for little siblin
+ g\, then quiet play (puzzles\, coloring or an audiobook) while the 2-year-
+ old falls asleep.
+CATEGORIES:Bedtime routine,5-year-old
+END:VEVENT
+BEGIN:VEVENT
+UID:5yo-1900-mo@kids-bedtime-routine
+DTSTAMP:20261206T215757Z
+DTSTART:20261207T190000
+DTEND:20261207T193000
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:⭐ 5yo: Special time – LEGO / blocks
+DESCRIPTION:5-year-old · 7:00–7:30 PM\nToday's idea: LEGO / blocks\n\nOn
+ e-on-one time with a parent: the big-kid perk for staying up later. Keep i
+ t calm and screen-free.
+CATEGORIES:Bedtime routine,5-year-old
+END:VEVENT
+BEGIN:VEVENT
+UID:5yo-1900-tu@kids-bedtime-routine
+DTSTAMP:20261206T215757Z
+DTSTART:20261208T190000
+DTEND:20261208T193000
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:⭐ 5yo: Special time – Board or card game
+DESCRIPTION:5-year-old · 7:00–7:30 PM\nToday's idea: Board or card game\
+ n\nOne-on-one time with a parent: the big-kid perk for staying up later. K
+ eep it calm and screen-free.
+CATEGORIES:Bedtime routine,5-year-old
+END:VEVENT
+BEGIN:VEVENT
+UID:5yo-1900-we@kids-bedtime-routine
+DTSTAMP:20261206T215757Z
+DTSTART:20261209T190000
+DTEND:20261209T193000
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:⭐ 5yo: Special time – Draw together
+DESCRIPTION:5-year-old · 7:00–7:30 PM\nToday's idea: Draw together\n\nOn
+ e-on-one time with a parent: the big-kid perk for staying up later. Keep i
+ t calm and screen-free.
+CATEGORIES:Bedtime routine,5-year-old
+END:VEVENT
+BEGIN:VEVENT
+UID:5yo-1900-th@kids-bedtime-routine
+DTSTAMP:20261206T215757Z
+DTSTART:20261210T190000
+DTEND:20261210T193000
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:⭐ 5yo: Special time – Puzzle together
+DESCRIPTION:5-year-old · 7:00–7:30 PM\nToday's idea: Puzzle together\n\n
+ One-on-one time with a parent: the big-kid perk for staying up later. Keep
+  it calm and screen-free.
+CATEGORIES:Bedtime routine,5-year-old
+END:VEVENT
+BEGIN:VEVENT
+UID:5yo-1900-fr@kids-bedtime-routine
+DTSTAMP:20261206T215757Z
+DTSTART:20261211T190000
+DTEND:20261211T193000
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:⭐ 5yo: Special time – Kid's choice!
+DESCRIPTION:5-year-old · 7:00–7:30 PM\nToday's idea: Kid's choice!\n\nOn
+ e-on-one time with a parent: the big-kid perk for staying up later. Keep i
+ t calm and screen-free.
+CATEGORIES:Bedtime routine,5-year-old
+END:VEVENT
+BEGIN:VEVENT
+UID:5yo-1930-mo-tu-we-th-fr@kids-bedtime-routine
+DTSTAMP:20261206T215757Z
+DTSTART:20261207T193000
+DTEND:20261207T194500
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR
+SUMMARY:🪥 5yo: Snack\, potty & teeth
+DESCRIPTION:5-year-old · 7:30–7:45 PM\n\nSmall snack if hungry (like a b
+ anana or milk)\, potty\, then brush teeth with a pea-size amount of fluori
+ de toothpaste.
+CATEGORIES:Bedtime routine,5-year-old
+END:VEVENT
+BEGIN:VEVENT
+UID:5yo-1945-mo-tu-we-th-fr@kids-bedtime-routine
+DTSTAMP:20261206T215757Z
+DTSTART:20261207T194500
+DTEND:20261207T200000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR
+SUMMARY:📖 5yo: Stories & lights out
+DESCRIPTION:5-year-old · 7:45–8:00 PM\n\n1-2 books or a chapter. Ask "Wh
+ at was the best part of your day?" Cuddles\, nightlight on\, lights out by
+  8:00 PM.
+CATEGORIES:Bedtime routine,5-year-old
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📖 5yo: Stories & lights out
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
